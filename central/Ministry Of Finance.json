@@ -1,0 +1,62 @@
+[
+    {
+        "Title": "Pradhan Mantri Jeevan Jyoti Bima Yojana",
+        "Description": "Pradhan Mantri Jeevan Jyoti Bima Yojana (PMJJBY) is an insurance scheme offering life insurance cover for death due to any reason. It is a one-year cover, renewable from year to year. The scheme is offered by banks/post offices and administered through life insurance companies.",
+        "Tags": "Claim Form, Consent, Jansuraksha, LIC",
+        "Link": "https://www.myscheme.gov.in/schemes/pmjjby"
+    },
+    {
+        "Title": "Mahila Samman Savings Certificate",
+        "Description": "The scheme “Mahila Samman Savings Certificate” was launched by the Department of Economic Affairs, Ministry of Finance to provide financial security to every girl and woman in India.",
+        "Tags": "Girl, Investment, Mahila, Saving, Woman",
+        "Link": "https://www.myscheme.gov.in/schemes/mssc"
+    },
+    {
+        "Title": "Internship Programme Of The Department Of Expenditure",
+        "Description": "The Internship Programme of the Department of Expenditure aims to familiarize willing and eligible undergraduates pursuing five-year integrated courses and Graduates pursuing post-Graduation/ post-Graduates pursuing Research with the overall process of formulation of economic policies of the Govt.",
+        "Tags": "Economics, Expenditure, Finance, Internship",
+        "Link": "https://www.myscheme.gov.in/schemes/ipdop"
+    },
+    {
+        "Title": "National Savings Certificates (VIII-Issue) Scheme",
+        "Description": "The scheme “National Savings Certificates (VIII-Issue) Scheme” was launched by the Department of Economic Affairs, Ministry of Finance, Government of India to promote a culture of long-term savings among individuals.",
+        "Tags": "Certificate, Investment, Savings",
+        "Link": "https://www.myscheme.gov.in/schemes/nscs"
+    },
+    {
+        "Title": "Internship Scheme Of The Department Of Economic Affairs",
+        "Description": "The Department of Economic Affairs of the Ministry of Finance manages the Internship Scheme for PhD or postgraduate students working on specific issues relating to macroeconomic management, capital Markets, Economic Reforms, Exchange Management, Foreign Investment in India, etc.",
+        "Tags": "Education, Internship, Postgraduate, Student",
+        "Link": "https://www.myscheme.gov.in/schemes/is-dea"
+    },
+    {
+        "Title": "Pradhan Mantri Garib Kalyan Anna Yojana",
+        "Description": "The scheme provides free food grain through the Public Distribution System, to all the priority households (ration card holders and those identified by the Antyodaya Anna Yojana scheme) - Migrants and the Poor.",
+        "Tags": "Anna, Food Grains, Ration, Rice, Wheat",
+        "Link": "https://www.myscheme.gov.in/schemes/pm-gkay"
+    },
+    {
+        "Title": "Indirect Tax Internship Scheme In Central Board Of Indirect Taxes And Customs (CBIC)",
+        "Description": "The \"Indirect Tax Internship Scheme\" by CBIC takes Law Students/ Graduates as Interns every year. The interns are expected to study case files, assist in legal research and drafting of petitions, brief the counsels and extend any other related legal/general assistance to officers/counsels.",
+        "Tags": "Finance, Individual, Law, Student, Tax",
+        "Link": "https://www.myscheme.gov.in/schemes/itiscbic"
+    },
+    {
+        "Title": "Pradhan Mantri Jan Dhan Yojana",
+        "Description": "A National Mission for Financial Inclusion (NMFI), namely, Pradhan Mantri Jan Dhan Yojana (PMJDY) was launched by the Prime Minister across the country on 28th August, 2014. It envisages to provide  universal banking services for every unbanked adult in the country.",
+        "Tags": "Bank, Chota Khata, Insurance, Jan Dhan",
+        "Link": "https://www.myscheme.gov.in/schemes/pmjdy"
+    },
+    {
+        "Title": "SMILE - Comprehensive Rehabilitation For Welfare Of Transgender Persons – Skill Development And Training",
+        "Description": "The scheme aims to provide employment opportunities to the person belonging to transgender person community by providing them market-oriented skills.",
+        "Tags": "Skill Developemnt, Training, Transgender",
+        "Link": "https://www.myscheme.gov.in/schemes/smile-skill-and-training"
+    },
+    {
+        "Title": "Atal Pension Yojana",
+        "Description": "Atal Pension Yojana (APY) is an old age income security scheme for a  savings account holder  in the age group of 18-40 years,  who is not an income tax-payee. It helps to address longevity risks among  workers in unorganized sector and encourages the workers to voluntarily save for retirement.",
+        "Tags": "Bank Account Holders, Pension, Unorganized Workers",
+        "Link": "https://www.myscheme.gov.in/schemes/apy"
+    }
+]

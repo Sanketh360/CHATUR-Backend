@@ -1,0 +1,32 @@
+[
+    {
+        "Title": "Atal Mission For Rejuvenation And Urban Transformation",
+        "Description": "Providing basic services (e.g. water supply, sewerage, urban transport) to households and building amenities in cities which will improve the quality of life for all, especially the poor and the disadvantaged is a national priority.",
+        "Tags": "Basic Services, Drainage, Green Space, Non-Motorized, Parks, Septage Management, Sewerage, Storm Water, Urban Transport",
+        "Link": "https://www.myscheme.gov.in/schemes/amrut"
+    },
+    {
+        "Title": "Swachh Bharat Mission – Urban 2.0",
+        "Description": "A sanitation scheme for the construction of Individual Household Latrines (IHHL) for urban households.",
+        "Tags": "Sanitation, Toilet",
+        "Link": "https://www.myscheme.gov.in/schemes/sbm-u"
+    },
+    {
+        "Title": "Pradhan Mantri Awas Yojana - Urban",
+        "Description": "A flagship mission implemented by MoHUA, addressing urban housing shortage. The beneficiaries include Economically Weaker Section (EWS) / Low Income Group (LIG) and Middle Income Group (MIG) categories, including slum dwellers, by ensuring a pucca house to all eligible urban households by 2022.",
+        "Tags": "Housing, Loan, Rehabilitation, Sanitation, Urban",
+        "Link": "https://www.myscheme.gov.in/schemes/pmay-u"
+    },
+    {
+        "Title": "Credit Linked Subsidy Scheme for Middle Income Group",
+        "Description": "Under Credit Linked Subsidy Scheme, beneficiaries of Middle-Income Group (MIG) can seek housing loans from Banks, Housing Finance Companies and other such institutions for acquisition/ construction of house (including re-purchase).",
+        "Tags": "CLSS, Credit Linked, House, Loan, MIG, Subsidy",
+        "Link": "https://www.myscheme.gov.in/schemes/clssmig"
+    },
+    {
+        "Title": "PM Street Vendor’s AtmaNirbhar Nidhi (PM SVANidhi)",
+        "Description": "PM SVANidhi is a micro-credit scheme launched on 1st June 2020 by the MoHUA to provide handholding support to street vendors. The scheme facilitates a working capital collateral-free loan of ₹10,000, with subsequent loans of ₹20,000 and ₹50,000 with a 7% interest subsidy.",
+        "Tags": "Affordable Credit, Digital Empowerment, Enhanced Livelihood, Street Vendors, Working Capital Loan",
+        "Link": "https://www.myscheme.gov.in/schemes/pm-svanidhi"
+    }
+]

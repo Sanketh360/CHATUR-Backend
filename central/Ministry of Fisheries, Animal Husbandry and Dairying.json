@@ -1,0 +1,62 @@
+[
+    {
+        "Title": "Livestock Health and Diseases Control",
+        "Description": "The Livestock Health and Diseases Control (LH&DC) scheme is a Centrally Sponsored Scheme (CSS) implemented by the Department of Animal Husbandry and Dairying (DAHD), Ministry of Agriculture and Farmers' Welfare, Government of India.",
+        "Tags": "Animal Health, Animal Husbandry, Livestock Diseases",
+        "Link": "https://www.myscheme.gov.in/schemes/lhadc"
+    },
+    {
+        "Title": "Establishment of Entrepreneur for Breed Development in Small Ruminant Sector (Sheep and Goat Farming)",
+        "Description": "The scheme for the \"Establishment of Entrepreneurs for Breed Development in the Small Ruminant Sector (Sheep and Goat Farming)\" falls under the Sub-mission on Breed Development of Livestock and Poultry. The Entrepreneurs / Eligible Entities can establish sheep and goat breeding unit.",
+        "Tags": "Breed, Entrepreneur, Goat, Investment, Sheep, Subsidy",
+        "Link": "https://www.myscheme.gov.in/schemes/eebdsrs"
+    },
+    {
+        "Title": "Pradhan Mantri Matsya Sampada Yojana",
+        "Description": "Introduced by the Department of Fisheries, Pradhan Mantri Matsya Sampada Yojana (PMMSY) is a scheme to bring about ecologically healthy, economically viable, and socially inclusive development of the fisheries sector of India.",
+        "Tags": "Agriculture, Farming, Fisheries",
+        "Link": "https://www.myscheme.gov.in/schemes/pmmsy"
+    },
+    {
+        "Title": "National Livestock Mission: Establishment of State Semen Bank",
+        "Description": "\"Establishment of State Semen Bank (Genetic Improvement of Sheep and Goat breeds)\" aims at the genetic improvement of sheep/goat breeds through selective breeding by propagation of superior male germplasm through artificial insemination.",
+        "Tags": "Bank, Buffalo, Gene, Goat, Semen, Sheep",
+        "Link": "https://www.myscheme.gov.in/schemes/essb"
+    },
+    {
+        "Title": "National Livestock Mission: Establishment of Entrepreneurship for Breed Development of Rural Poultry",
+        "Description": "The scheme aims to promote entrepreneurship in rural poultry farming. Through this scheme, a 50% capital subsidy is provided for establishing Parent Farms, Rural Hatcheries, and Brooder cum Mother Units.",
+        "Tags": "Brooder Cum Mother Unit, Entrepreneurship, Parent Farm, Poultry Farming, Rural Hatchery, Rural Poultry, Subsidy",
+        "Link": "https://www.myscheme.gov.in/schemes/eebdrp"
+    },
+    {
+        "Title": "National Livestock Mission: Promotion of Piggery Entrepreneur",
+        "Description": "The scheme aims to promote entrepreneurship in pig farming by providing a one-time capital subsidy of up to ₹30 lakh to eligible entrepreneurs and organizations to establish breeder farms.",
+        "Tags": "Enterpreneurship, Entrepreneur, Genetic Upgradation, Piggery, Pork Export, Pork Production, Subsidy",
+        "Link": "https://www.myscheme.gov.in/schemes/ppe"
+    },
+    {
+        "Title": "National Livestock Mission: Genetic Improvement of Pig breeds - Establishment of Pig Semen Collection and Processing Lab",
+        "Description": "The Scheme aims to enhance per-animal productivity, reduce inbreeding, and minimize sexually transmitted diseases in pigs. Through this scheme, financial assistance is provided for establishing semen processing labs at government pig farms.",
+        "Tags": "Boar, Genetic Improvement, Pig Farm, Pig Semen, Processing Lab",
+        "Link": "https://www.myscheme.gov.in/schemes/epscpl"
+    },
+    {
+        "Title": "National Scheme Of Welfare Of Fishermen",
+        "Description": "The National Scheme of Welfare of Fishermen provides financial assistance to fishermen. They can use these for constructing houses and community halls for both recreation and work purposes. Further, through the amount availed under this scheme, fishermen can install tube wells.",
+        "Tags": "Financial Assistance, Fisheries, Social Welfare",
+        "Link": "https://www.myscheme.gov.in/schemes/nswf"
+    },
+    {
+        "Title": "National Livestock Mission: Genetic Improvement of Pig Breeds - Import of Exotic Pig Germplasm",
+        "Description": "The scheme aims to enhance indigenous pig productivity through genetic upgradation. The scheme supports the establishment of pig semen collection and processing labs and the import of exotic pig germplasm.",
+        "Tags": "Animal Husbandry, Import Exotic Pig, Livestock Agencies, Livestock Board, Pig, Pig Germplasm, Pig Semen",
+        "Link": "https://www.myscheme.gov.in/schemes/iepg"
+    },
+    {
+        "Title": "Sub-mission on Breed Development of Livestock and Poultry",
+        "Description": "The Department of Animal Husbandry & Dairying introduced the National Livestock Mission as umbrella scheme. The \"Sub-mission on Breed Development of Livestock and Poultry\" is the realigned National Livestock Mission, which is the scheme's sub-mission.",
+        "Tags": "Farming, Livestock, Poultry, Rural",
+        "Link": "https://www.myscheme.gov.in/schemes/smbdlp"
+    }
+]
