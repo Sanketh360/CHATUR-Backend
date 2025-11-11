@@ -1,21 +1,45 @@
 [
     {
-        "Title": "Innovation In Science Pursuit For Inspired Research (INSPIRE) - Faculty Fellowship",
-        "Description": "The \"INSPIRE FACULTY FELLOWSHIP\" component provides opportunities to 100 persons every year with Ph.D. qualifications in the age group of 27-32 years for 5 years to carry out research in both basic and applied science areas including engineering, medicine, agriculture, and veterinary sciences.",
-        "Tags": "Faculty, Fellowship, PhD, Research, Science",
-        "Link": "https://www.myscheme.gov.in/schemes/inspire-ff"
+        "Title": "Prime Minister’s Fellowship for Doctoral Research",
+        "Description": "Prime Minister’s Fellowship for Doctoral Research scheme is a prestigious initiative of Science and Engineering Research Board (SERB), Department of Science & Technology, Government of India towards the advancement of university research engagements in line with industry requirement.",
+        "Tags": "Doctoral, Fellow, Fellowship, PhD, Research, SERB",
+        "Link": "https://www.myscheme.gov.in/schemes/pmfdr"
     },
     {
-        "Title": "Junior Research Fellowship",
-        "Description": "The Department of Biotechnology, Ministry of Science & Technology, Government of India provides fellowships for pursuing research in biotechnology and life-sciences through the \"DBT-Junior Research Fellowship\" (DBT-JRF) Programme.",
-        "Tags": "Financial Assistance, Lecturer, Professor, Research Scientist",
-        "Link": "https://www.myscheme.gov.in/schemes/jrfbio"
+        "Title": "Prime Minister Early Career Research Grant",
+        "Description": "This programme is initiated by the Anusandhan National Research Foundation (ANRF) to assist researchers to initiate their research career in a new institution with a flexible budget and progressive initiatives for ease of doing research.",
+        "Tags": "ANRF, Engineering, PhD, Research, Research Grant, Researcher, Science",
+        "Link": "https://www.myscheme.gov.in/schemes/pmecrg"
     },
     {
-        "Title": "ASEAN-India Research Training Fellowship",
-        "Description": "The “ASEAN-India Research Training Fellowship (AI-RTF)” is a fellowship scheme initiated by the Department of Science & Technology, Government of India under ASEAN-India Science & Technology Development Fund to support young talented researchers/scientists of ASEAN member countries.",
-        "Tags": "ASEAN, Fellowship, FICCI, Innovation, Research, Science, Technology",
-        "Link": "https://www.myscheme.gov.in/schemes/ai-rtf"
+        "Title": "Hari Om Ashram Prerit Senior Scientist Award",
+        "Description": "The Hari Om Ashram Prerit Senior Scientist Award was established to commemorate the birth centenary of Pujya Shri Mota, the founder of the Hari Om Ashram, Nadiad. It is awarded to an eminent Indian scientist for their innovative and outstanding contributions to the field of Science and Technology.",
+        "Tags": "Award, Cash Prize, Scientist",
+        "Link": "https://www.myscheme.gov.in/schemes/hoapssa"
+    },
+    {
+        "Title": "SERB International Research Experience",
+        "Description": "The Science and Engineering Research Board (SERB), a statutory body under the Department of Science and Technology, Government of India has launched \"SERB International Research Experience (SIRE)\".",
+        "Tags": "Fellow, Fellowship, International Research, SERB, SIRE",
+        "Link": "https://www.myscheme.gov.in/schemes/sire"
+    },
+    {
+        "Title": "National Science Chair- Scientific Excellence",
+        "Description": "The main aim of the scheme is to recognize active eminent senior resident Indian superannuated scientists for their outstanding contributions both nationally and internationally, in the areas of Science, Technology, Engineering, Mathematics (STEM) & Medicine, to promote excellence and growth in R&D.",
+        "Tags": "Chair, Fellowship, Research, Science, Scientific Excellence, Scientist, SERB, Superannuated",
+        "Link": "https://www.myscheme.gov.in/schemes/nsc-se"
+    },
+    {
+        "Title": "SERB - POWER Research Grants",
+        "Description": "The aim of the ‘SERB - POWER Research Grants’ is to encourage emerging and eminent women researchers for individual-centric and competitive mode of research funding to undertake R&D activities in frontier areas of science and engineering.",
+        "Tags": "Investigator, POWER, Research Grant, SERB, Woman Researcher, Woman Scientist",
+        "Link": "https://www.myscheme.gov.in/schemes/serbpowerrg"
+    },
+    {
+        "Title": "Rashtriya Vigyan Puraskar",
+        "Description": "The objective of the Rashtriya Vigyan Puraskar (RVP) is to recognise the notable and inspiring contribution made by the scientists, technologists and innovators individually or in teams in various fields of science, technology and technology- led innovation.",
+        "Tags": "Awards, Development, Science, Scientists, Technology",
+        "Link": "https://www.myscheme.gov.in/schemes/rvp"
     },
     {
         "Title": "Biotechnology Ignition Grant Scheme",
@@ -24,39 +48,15 @@
         "Link": "https://www.myscheme.gov.in/schemes/big"
     },
     {
-        "Title": "Visiting Advanced Joint Research Faculty Scheme",
-        "Description": "VAJRA Faculty Scheme is a dedicated program exclusively for overseas scientists and academicians with emphasis on NRI and Persons of Indian Origin/Overseas Citizen of India to work as adjunct/visiting faculty for a specific period of time in Indian Public funded academic and research institutions.",
-        "Tags": "Faculty, Joint Research, NRI, OCI, Overseas, SERB, VAJRA, Visiting",
-        "Link": "https://www.myscheme.gov.in/schemes/vajra"
+        "Title": "Abdul Kalam Technology Innovation National Fellowship",
+        "Description": "Indian National Academy of Engineering (INAE) will award \"Abdul Kalam Technology Innovation National Fellowship\" to outstanding engineers to recognize, encourage and support translational research by individuals to achieve excellence in engineering, innovation and technology development.",
+        "Tags": "Abdul Kalam, Fellowship, Innovation, Research, SERB, Translational Research",
+        "Link": "https://www.myscheme.gov.in/schemes/aktinf"
     },
     {
-        "Title": "Technology Development And Utilization Programme For Women",
-        "Description": "In order to meet the specific needs of women and to enhance the contribution of women towards technology capability building, the “Technology Development & Utilization Programme for Women (TDUPW)” has been formulated by the Department of Scientific and Industrial Research (DSIR).",
-        "Tags": "Capacity Building, Research, Science, Technology, Women",
-        "Link": "https://www.myscheme.gov.in/schemes/tdupw"
-    },
-    {
-        "Title": "Innovation In Science Pursuit For Inspired Research (INSPIRE) - Fellowship",
-        "Description": "INSPIRE Fellowship is one of the components of INSPIRE scheme implemented by the Department of Science and Technology (DST), Government of India to strengthen the Science and Technology base of the country. This Component focuses on attracting students to pursue doctoral degree.",
-        "Tags": "Doctoral, Fellowship, Science, University",
-        "Link": "https://www.myscheme.gov.in/schemes/inspire-f"
-    },
-    {
-        "Title": "Ramalingaswami Re-Entry Fellowship",
-        "Description": "The Department of Biotechnology has instituted a scheme known as the “Ramalingaswami Re-Entry Fellowship”. The scheme is aimed at Indian Nationals who are working overseas in various fields of biotechnology and life sciences and are interested in taking up scientific research positions in India.",
-        "Tags": "Fellowship, Grant, PhD, Research",
-        "Link": "https://www.myscheme.gov.in/schemes/rrf"
-    },
-    {
-        "Title": "Innovation In Science Pursuit For Inspired Research (INSPIRE) - Internship",
-        "Description": "INSPIRE INTERNSHIP aims to provide exposure to the top 1% of students at the Class X Board level by organizing Science Camps either during summer or winter which provides an opportunity for them to interact with Science icons from India and abroad, including Nobel Laureates.",
-        "Tags": "Camp, Internship, Science, Student",
-        "Link": "https://www.myscheme.gov.in/schemes/inspire-i"
-    },
-    {
-        "Title": "Swarnajayanti Fellowships Scheme",
-        "Description": "Under this scheme, a selected number of young scientists, with proven track record, are provided special assistance and support to enable them to pursue basic research in frontier areas of science and technology.",
-        "Tags": "Fellowship, PhD, Research, Swarnajayanti, Young Scientist",
-        "Link": "https://www.myscheme.gov.in/schemes/sjfs"
+        "Title": "National Grassroots Innovation and Outstanding Traditional Knowledge Awards",
+        "Description": "National Innovation Foundation (NIF)-India, an autonomous body of the Department of Science and Technology, Government of India, invites entries of unaided technological innovations and traditional knowledge developed at grassroots by an individual (Citizen of India) or group.",
+        "Tags": "Awards, Citizen Of India, National, Science, Technology",
+        "Link": "https://www.myscheme.gov.in/schemes/ngiaotk"
     }
 ]

@@ -1,62 +1,62 @@
 [
     {
-        "Title": "Savitribai Jyotirao Phule Fellowship For Single Girl Child",
-        "Description": "Savitribai Jyotirao Phule Fellowship for Single Girl Child (SJSGC) is a Fellowship Scheme by the University Grants Commission (UGC), Department of Higher Education, for pursuing research work leading to the award of a Ph.D. degree. The target group of this scheme is the ‘single girl child'.",
-        "Tags": "Fellowship, Girl Child, Ph.D.",
-        "Link": "https://www.myscheme.gov.in/schemes/sjpfsgc"
+        "Title": "Pradhan Mantri Uchchatar Shiksha Protsahan (PM-USP) Central Sector Scheme of Scholarship for College and University students",
+        "Description": "A scholarship scheme by the Dept. of Higher Education to provide financial assistance to meritorious students from poor families to meet a part of their day-to-day expenses while pursuing higher studies. The scholarships are awarded on the basis of results of Higher Secondary / Class 12th Board Exam",
+        "Tags": "College, Financial Assistance, Scholarship, Student, University",
+        "Link": "https://www.myscheme.gov.in/schemes/csss-cus"
     },
     {
-        "Title": "Institutions of Eminence scheme",
-        "Description": "Institutions of Eminence scheme has been launched in order to empower Higher Educational Institutions and to help them become world class teaching and research institutions.",
-        "Tags": "Education, Financial Assistance, Infrastructure",
-        "Link": "https://www.myscheme.gov.in/schemes/ies"
+        "Title": "Pradhan Mantri Uchchatar Shiksha Protsahan Yojana: Central Sector Interest Subsidy Scheme",
+        "Description": "The scheme provides full interest subsidy during the moratorium period on loan availed under Model Education Loan Scheme of Indian Banks’ Association (IBA) to students belonging to economically weaker sections whose annual parental income is up to ₹4.5 Lakhs from all sources.",
+        "Tags": "Economically Weaker Sections, Education Loan, IBA, Interest Subsidy, Professional Programmes, Student, Technical Programmes",
+        "Link": "https://www.myscheme.gov.in/schemes/pm-uspycsiss"
     },
     {
-        "Title": "Modernisation And Removal Of Obsolescence",
-        "Description": "MODROB scheme, one of the AICTE Quality Improvement Scheme (AQIS), intends to support the development of laboratories with appropriate equipment/ technology/ tools/ software and encourages financial contribution from the industry.",
-        "Tags": "Grant, Institution",
-        "Link": "https://www.myscheme.gov.in/schemes/modrob"
+        "Title": "PM POSHAN - Prime Minister's Overarching Scheme For Holistic Nourishment",
+        "Description": "PM POSHAN is a centrally sponsored scheme by the Department of School Education & Literacy, Ministry of Education. Under this scheme, one hot cooked meal will be provided to the children studying in Government and Government – aided schools. The Scheme is implemented by the Ministry of Education.",
+        "Tags": "Children, Govt Scheme, Health, Nutrition India, School",
+        "Link": "https://www.myscheme.gov.in/schemes/pm-poshan"
     },
     {
-        "Title": "Quality Improvement Programme (QIP)",
-        "Description": "The primary objective of this scheme is to enhance the expertise and capabilities of faculty members in degree and diploma-level institutions across the country. The aim is to enable teachers to acquire Master's and Doctoral degrees and instil in them a culture of research.",
-        "Tags": "Allowance, Direct Benefit Transfer, Faculty, Postgraduation, Scholarship",
-        "Link": "https://www.myscheme.gov.in/schemes/qip"
+        "Title": "Pradhan Mantri Uchchatar Shiksha Protsahan Yojana - Special Scholarship Scheme for Jammu & Kashmir and Ladakh",
+        "Description": "This initiative provides academic fees and maintenance allowances to support students from Jammu & Kashmir and Ladakh pursuing higher education outside the Union Territories",
+        "Tags": "Education, Financial Assistance, Scholarship",
+        "Link": "https://www.myscheme.gov.in/schemes/pm-usp-sssjkl"
     },
     {
-        "Title": "AICTE - Research Promotion Scheme (RPS)",
-        "Description": "The scheme \"AICTE - Research Promotion Scheme (RPS)\" was introduced by the All India Council for Technical Education (AICTE), Department of Higher Education (DoHE) in order to promote research in identified thrust areas of technical education. The maximum limit of funding is ₹ 25,00,000.",
-        "Tags": "Research",
-        "Link": "https://www.myscheme.gov.in/schemes/arps"
+        "Title": "Pradhan Mantri Vidyalaxmi (PM-Vidyalaxmi) Scheme",
+        "Description": "The \"Pradhan Mantri Vidyalaxmi (Pm-vidyalaxmi) Scheme\" aims to provide financial support for higher education through education loans. Under this scheme, financial assistance of up to ₹10,00,000/- is provided to meritorious students seeking admission to domestic institutions.",
+        "Tags": "College, Education, Loan, Merit, Student",
+        "Link": "https://www.myscheme.gov.in/schemes/pmvs"
     },
     {
-        "Title": "Fellowship For Superannuated Faculty Members",
-        "Description": "The \"Fellowship for Superannuated Faculty Members\" scheme is a fellowship scheme by the University Grants Commission (UGC), Department of Higher Education to provide opportunities to superannuated faculty members of Universities/Institutes/Colleges, hereinafter “Institutions” to pursue research.",
-        "Tags": "Faculty, Fellowship",
-        "Link": "https://www.myscheme.gov.in/schemes/ffsfm"
+        "Title": "ICSSR Doctoral Fellowship",
+        "Description": "The Indian Council of Social Science Research (ICSSR) offers Doctoral Fellowships to support full-time Ph.D. scholars engaged in high-quality research in the field of social and human sciences. These fellowships are awarded to Indian research scholars registered in Ph.D. programs at UGC-recognized u",
+        "Tags": "Doctoral Fellowship, ICSSR Fellowships, PhD, Research Scholars, Social Science Research",
+        "Link": "https://www.myscheme.gov.in/schemes/doctoral-fellowship"
     },
     {
-        "Title": "AICTE-IDEA (Idea Development, Evaluation & Application) LAB SCHEME",
-        "Description": "Through Idea Lab Scheme, AICTE will be setting up Idea Labs in AICTE approved institutions to encourage students for application of science, technology engineering and mathematics (STEM) fundamentals towards enhanced hands-on experience, learning by doing and even product visualization.",
-        "Tags": "Engineering College And University, Financial Support, Infrastructure, Lab",
-        "Link": "https://www.myscheme.gov.in/schemes/aiideals"
+        "Title": "AICTE-LILAVATI AWARD",
+        "Description": "AICTE-LILAVATI AWARD intends to recognize efforts being made by AICTE-approved institutions to treat women with ‘equality and fairness’ in all spheres of their lives.",
+        "Tags": "AICTE, Financial Assistance, Women Empowerment",
+        "Link": "https://www.myscheme.gov.in/schemes/ala"
     },
     {
-        "Title": "AICTE-Margdarshan scheme",
-        "Description": "Margdarshan Initiative has been introduced by All India Council for Technical Education in 2018 for facilitating the technical institutes in order to improve the quality of technical education as a whole through accreditation by providing access to the facilities available in host institute.",
-        "Tags": "Grant-in-aid, Mentee Beneficiary Institutes, Mentor Institute, Technical Education",
-        "Link": "https://www.myscheme.gov.in/schemes/ams"
+        "Title": "AICTE – Saksham Scholarship Scheme For Specially-Abled Student (Degree)",
+        "Description": "Saksham is a Scholarship Scheme by the Ministry of Education, implemented by AICTE, aimed at providing encouragement and support to specially-abled children to pursue technical education. This is an attempt to give every young specially-abled student the opportunity to study further.",
+        "Tags": "PwD, Scholarship",
+        "Link": "https://www.myscheme.gov.in/schemes/sak-deg"
     },
     {
-        "Title": "“Ishan Uday” Special Scholarship Scheme For North Eastern Region",
-        "Description": "A scholarship scheme by the Ministry of Education and the University Grants Commission. Taking special interest with regard to the promotion of higher education in the NER, i.e. for improving the GER, promoting higher education, and encouraging children belonging to the economically weaker sections.",
-        "Tags": "Financial Assistance, Scholarship",
-        "Link": "https://www.myscheme.gov.in/schemes/iu-sss-ner"
+        "Title": "Research Grant For In-Service Faculty Members",
+        "Description": "The scheme \"Research Grant for In-Service Faculty Members\" was introduced by the University Grants Commission (UGC), Department of Higher Education (DoHE). The objective of this research grant is to provide opportunities to regularly appointed faculty members of Universities/ Institutes/ Colleges.",
+        "Tags": "Faculty, Fellowship, Research, UGC",
+        "Link": "https://www.myscheme.gov.in/schemes/rgisfm"
     },
     {
-        "Title": "National Fellowship For OBC Students",
-        "Description": "\"National Fellowship for OBC Students\" was launched by the University Grants Commission (UGC) during the financial year 2014-15 to increase the opportunities for the students of Other Backward Classes (OBCs) to pursue higher education leading to acquiring degrees such as M.Phil. and Ph.D.",
-        "Tags": "Fellowship, OBC",
-        "Link": "https://www.myscheme.gov.in/schemes/nfos"
+        "Title": "Emeritus Fellowship",
+        "Description": "A fellowship scheme by University Grants Commission to provide an opportunity to superannuated teachers to pursue active research in their respective field of specialization in Indian Universities/Colleges/ Institutions.",
+        "Tags": "Fellowship, Research & Teaching, Teacher",
+        "Link": "https://www.myscheme.gov.in/schemes/ef"
     }
 ]

@@ -10,7 +10,7 @@ from selenium.webdriver.support import expected_conditions as EC
 from bs4 import BeautifulSoup
 
 # Path to your chromedriver
-CHROMEDRIVER_PATH = "D:/chromedriver-win64/chromedriver.exe"
+CHROMEDRIVER_PATH ="d:/chromedriver-win64/chromedriver-win64/chromedriver.exe"
 OUTPUT_DIR = "central"
 
 # URLs mapped to ministry names (you can add all ministries here)
@@ -156,14 +156,20 @@ def scrape_ministry(driver, wait, ministry_name, url):
 
     return all_schemes
 
+from webdriver_manager.chrome import ChromeDriverManager
+
 # Main execution
 def main():
     os.makedirs(OUTPUT_DIR, exist_ok=True)
 
-    service = Service(CHROMEDRIVER_PATH)
     options = webdriver.ChromeOptions()
     options.add_argument("--start-maximized")
-    driver = webdriver.Chrome(service=service, options=options)
+    options.add_experimental_option("excludeSwitches", ["enable-logging"])  # suppress DevTools spam
+    options.add_argument("--disable-gpu")
+    # options.add_argument("--headless")  # enable this if you want no browser window
+
+    # ✅ webdriver-manager handles version automatically
+    driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()), options=options)
     wait = WebDriverWait(driver, 10)
 
     for ministry, url in MINISTRY_URLS.items():

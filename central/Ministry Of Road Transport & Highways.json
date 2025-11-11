@@ -1,14 +1,14 @@
 [
     {
-        "Title": "Scheme for Grant of Financial Assistance for Administering Road Safety Advocacy and Awards for the Outstanding Work Done in the Field of Road Safety",
-        "Description": "The objective of the Scheme is to stimulate and encourage opportunities for various agencies through participation, in order to create awareness on road safety.",
-        "Tags": "Advocacy, Award, Cooperative Society, Financial Assistance, NGO, Road Safety, Trust",
-        "Link": "https://www.myscheme.gov.in/schemes/sgfaarsaaowdfrs"
-    },
-    {
         "Title": "Good Samaritan Scheme",
         "Description": "Launched on 3rd Oct 2021 by the MoRTH, the scheme grants an award to the good samaritan who has saved the life of a victim of a fatal accident (involving a motor vehicle) by administering immediate assistance and rushing to the Hospital/Trauma Care Centre within the Golden Hour of the accident.",
         "Tags": "Accident, Citizen Empowerment, Health",
         "Link": "https://www.myscheme.gov.in/schemes/sgs"
+    },
+    {
+        "Title": "Scheme for Grant of Financial Assistance for Administering Road Safety Advocacy and Awards for the Outstanding Work Done in the Field of Road Safety",
+        "Description": "The objective of the Scheme is to stimulate and encourage opportunities for various agencies through participation, in order to create awareness on road safety.",
+        "Tags": "Advocacy, Award, Cooperative Society, Financial Assistance, NGO, Road Safety, Trust",
+        "Link": "https://www.myscheme.gov.in/schemes/sgfaarsaaowdfrs"
     }
 ]

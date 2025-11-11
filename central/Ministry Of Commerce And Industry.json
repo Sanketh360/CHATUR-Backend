@@ -1,21 +1,9 @@
 [
     {
-        "Title": "Support for Value Addition - Support to R&G units",
-        "Description": "This scheme aims to enhance the quality of coffee products and achieve value addition through the introduction of improved technologies in roasting, grinding, and packaging which will result in boosting domestic coffee consumption and entrepreneurship in the coffee sector.",
-        "Tags": "Agriculture, Direct Benefit Transfer, Farmer, Financial Assistance, Subsidy",
-        "Link": "https://www.myscheme.gov.in/schemes/icdpsva-srgu"
-    },
-    {
-        "Title": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Support for Eco-Certification / Organic Certification",
-        "Description": "The scheme aims to encourage coffee growers to improve quality for higher returns and improve access to high-value specialty markets through the production of eco-certified coffees. It also encourages small growers to form groups/collectives to take up eco-certification.",
+        "Title": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Drying Yards",
+        "Description": "The scheme \"Quality Upgradation / Certification: Drying Yards\" aims to facilitate the improvement of the quality of coffee produced by growers by encouraging them to establish infrastructure for quality enhancement and obtain certification for their coffees, enabling them to earn better returns.",
         "Tags": "Agriculture, DBT, Farmer, Subsidy",
-        "Link": "https://www.myscheme.gov.in/schemes/cdpnerqucsecoc"
-    },
-    {
-        "Title": "Development Support for Coffee in Traditional Areas: Eco-certification of Coffee",
-        "Description": "The scheme encourages coffee growers to access high-value speciality markets through the production of eco-certified coffees to realize higher returns by adhering to a set of standards that help in the communication of the various conditions surrounding the production of coffee.",
-        "Tags": "Agriculture, Coffee, DBT, Farmer, Subsidy",
-        "Link": "https://www.myscheme.gov.in/schemes/dsctaecc"
+        "Link": "https://www.myscheme.gov.in/schemes/cdpnerqucdy"
     },
     {
         "Title": "Coffee Development Programme in North Eastern Region: Quality Upgradation / Certification: Supply of Baby Pulpers",
@@ -24,28 +12,40 @@
         "Link": "https://www.myscheme.gov.in/schemes/cdpnerqucsbp"
     },
     {
-        "Title": "Internship Scheme For PG/Research Students In Directorate General Of Trade Remedies (DGTR)",
-        "Description": "The Internship Scheme by the Directorate General of Trade Remedies (DGTR) provides opportunities for young scholars, especially from Law / Economics stream, interested in learning about trade remedial investigations.",
-        "Tags": "Commerce, Internship, Internship, Postgraduation, Research, Trade",
-        "Link": "https://www.myscheme.gov.in/schemes/ispgrsdgtr"
+        "Title": "Summer Internship Scheme Of DGFT",
+        "Description": "The Summer Internship Scheme by the Directorate General of Foreign Trade is for the interaction of the officers of the Directorate with young scholars and researchers with brilliant academic backgrounds from reputed academic institutions pursuing Studies/Research in Public Policy/Economics/Law etc.",
+        "Tags": "Commerce, Foreign Trade, Internship, Public Policy, Student",
+        "Link": "https://www.myscheme.gov.in/schemes/sisdgft"
     },
     {
-        "Title": "Coffee Development Programme in North Eastern Region: Expansion of Coffee",
-        "Description": "The scheme \"Coffee Development Programme in North Eastern Region: Expansion of Coffee\" by the Coffee Board, Department of Commerce, Ministry of Commerce and Industry, aims to facilitate afforestation in the Jhum lands and help settle the tribals on a permanent footing.",
+        "Title": "Development Support for Coffee in Traditional Areas: Water Augmentation",
+        "Description": "The scheme \"Development Support for Coffee in Traditional Areas: Water Augmentation\" by the Coffee Board, Department of Commerce, aims to improve the production and productivity of coffee plantations by encouraging water augmentation in traditional areas.",
+        "Tags": "Coffee, DBT, Farmer, Subsidy, Water",
+        "Link": "https://www.myscheme.gov.in/schemes/dsctawa"
+    },
+    {
+        "Title": "Coffee Development Programme in North Eastern Region: Water Augmentation",
+        "Description": "The scheme \"Coffee Development Programme in North Eastern Region: Water Augmentation\" aims to improve the productivity and quality of coffee by facilitating the creation of infrastructure for water augmentation for irrigation and wet processing of coffee.",
         "Tags": "Agriculture, DBT, Farmer, Subsidy",
-        "Link": "https://www.myscheme.gov.in/schemes/cdpnerec"
+        "Link": "https://www.myscheme.gov.in/schemes/cdpnerwa"
     },
     {
-        "Title": "Startup India Seed Fund Scheme- For Incubators",
-        "Description": "The scheme “Startup India Seed Fund Scheme (SISFS)” was launched by the DPIIT on 19th April 2021 to provide financial assistance to startups for proof of concept, prototype development, product trials, market-entry, and commercialization.",
-        "Tags": "Financial Assistance, Incubator, Seed Fund, Startup",
-        "Link": "https://www.myscheme.gov.in/schemes/sisfs-fi"
+        "Title": "Scheme For Grant Of Rewards To The Children Of Salt Labourers",
+        "Description": "The scheme “Scheme for Grant of Rewards to the Children of Salt Labourers” was launched by Department for Promotion of Industry and Internal Trade (DPIIT), Ministry of Commerce and Industry in the year 1985.",
+        "Tags": "Children, Rewards, Salt Industry, Salt Labourers, Salt Workers, Students",
+        "Link": "https://www.myscheme.gov.in/schemes/sgrcsl"
     },
     {
-        "Title": "NPC Students Internship Program",
-        "Description": "National Productivity Council (NPC) provides internship training to students pursuing graduation and post-graduation. The interns shall be given exposure to related interventions being activities undertaken by NPC which will provide opportunities to learn and implement new concepts.",
-        "Tags": "Industry, Internship, Postgraduation, Student",
-        "Link": "https://www.myscheme.gov.in/schemes/npcsip"
+        "Title": "DPIIT Internship Scheme",
+        "Description": "DPIIT has introduced an internship scheme for students pursuing Under Graduate/Post Graduate degrees or Research Scholars enrolled in recognized universities/Institutions within India or abroad. The applicants can choose the  period of their choice ranging from one/two/three months.",
+        "Tags": "DPIIT, Internship, Post Graduate, Research Scholar, Student, Under Graduate",
+        "Link": "https://www.myscheme.gov.in/schemes/dpiit-is"
+    },
+    {
+        "Title": "Welfare Measures for Children of Labourers",
+        "Description": "This scheme aims to provide welfare measures in the form of educational stipends, incentives for academic excellence, and financial support for higher education to the children of SC/ST labourers who demonstrate exceptional academic performance and pursue higher education after 10th grade.",
+        "Tags": "DBT, Financial Assistance, Scheduled Caste, Scheduled Tribe, Scholarship, Stipend, Student",
+        "Link": "https://www.myscheme.gov.in/schemes/wmcl"
     },
     {
         "Title": "Coffee Development Programme in North Eastern Region: Consolidation of Coffee",
@@ -54,9 +54,9 @@
         "Link": "https://www.myscheme.gov.in/schemes/cdpnercc"
     },
     {
-        "Title": "Tea Development and Promotion Scheme (TDPS): Plantation Development for Small Tea Growers (PDSTG): Mechanization for Individual Small Growers",
-        "Description": "The objective of this component is to increase the production, productivity and quality of tea, overall development of small tea growers to help them move up in the value chain, sustainability of production by promoting organic tea cultivation& climate resilient tea and to make them self-reliant.",
-        "Tags": "Agriculture, Farmer, Plantation, Subsidy, Tea",
-        "Link": "https://www.myscheme.gov.in/schemes/tdpspdstgmisg"
+        "Title": "Pension Scheme for the Tappers in Small Rubber Plantations",
+        "Description": "The scheme “Pension Scheme for the Tappers in Small Rubber Plantations” was launched by the Rubber Board, Ministry of Commerce & Industry, Government of India to motivate tappers and retain them in the tapping job.",
+        "Tags": "Pension, Rubber, Rubber Plantation, Tapper",
+        "Link": "https://www.myscheme.gov.in/schemes/pstsrp"
     }
 ]

@@ -1,21 +1,21 @@
 [
     {
-        "Title": "National Centre for Communication Security (NCCS) Research Associates Scheme",
-        "Description": "NCCS engages young scholars as Research Associates  to contribute in development of Telecom Security eco system with in India by providing an opportunity to them to work in areas like Telecom Security Standard development, Lab recognition and Security Certification of telecom products.",
-        "Tags": "Bengaluru, Cybersecurity, DoT, ITSAR, Research, Telecommunications",
-        "Link": "https://www.myscheme.gov.in/schemes/nccsra"
+        "Title": "TEC Internship Scheme",
+        "Description": "The ‘TEC Internship Scheme’ intends to engage 25 Interns in order to study/formulate/operationalize/assess various works/projects/policies etc. The internship will provide an opportunity for young scholars to contribute to the TEC work and have insight into the related technical work.",
+        "Tags": "Graduation, Internship, Postgraduation, Research, Student, Telecommunication",
+        "Link": "https://www.myscheme.gov.in/schemes/tecis"
+    },
+    {
+        "Title": "National Centre For Communication Security (NCCS) Internship Scheme",
+        "Description": "The National Centre for Communication Security (NCCS) Internship Scheme allows young talent to be associated with the NCCS work for mutual benefit. It will enable NCCS to interact with young scholars and to get fresh ideas and study/ research support from the field of academics.",
+        "Tags": "Bengaluru, Bengaluru, Cybersecurity, DoT, Education, Graduation, Internship, Student, Telecommunications, Training",
+        "Link": "https://www.myscheme.gov.in/schemes/nccsis"
     },
     {
         "Title": "Deen Dayal SPARSH Yojana (Scholarship For Promotion Of Aptitude & Research In Stamps As A Hobby)",
         "Description": "\"Deen Dayal SPARSH Yojana\" awards annual scholarships to students who have good academic records and are also pursuing 'Philately' as a hobby. The objective is to “Promote Philately among children at a young age in a sustainable manner that can reinforce and supplement the academic curriculum.",
         "Tags": "Post, Pre-Matric, Scholarship, Student",
         "Link": "https://www.myscheme.gov.in/schemes/ddsy"
-    },
-    {
-        "Title": "TEC Internship Scheme",
-        "Description": "The ‘TEC Internship Scheme’ intends to engage 25 Interns in order to study/formulate/operationalize/assess various works/projects/policies etc. The internship will provide an opportunity for young scholars to contribute to the TEC work and have insight into the related technical work.",
-        "Tags": "Graduation, Internship, Postgraduation, Research, Student, Telecommunication",
-        "Link": "https://www.myscheme.gov.in/schemes/tecis"
     },
     {
         "Title": "Telecom Technology Development Fund",
@@ -30,9 +30,9 @@
         "Link": "https://www.myscheme.gov.in/schemes/dot-pli-scheme"
     },
     {
-        "Title": "National Centre For Communication Security (NCCS) Internship Scheme",
-        "Description": "The National Centre for Communication Security (NCCS) Internship Scheme allows young talent to be associated with the NCCS work for mutual benefit. It will enable NCCS to interact with young scholars and to get fresh ideas and study/ research support from the field of academics.",
-        "Tags": "Bengaluru, DoT, Education, Graduation, Internship, Student, Telecommunications, Training",
-        "Link": "https://www.myscheme.gov.in/schemes/nccsis"
+        "Title": "National Centre for Communication Security (NCCS) Research Associates Scheme",
+        "Description": "NCCS engages young scholars as Research Associates  to contribute in development of Telecom Security eco system with in India by providing an opportunity to them to work in areas like Telecom Security Standard development, Lab recognition and Security Certification of telecom products.",
+        "Tags": "Bengaluru, Cybersecurity, DoT, ITSAR, Research, Telecommunications",
+        "Link": "https://www.myscheme.gov.in/schemes/nccsra"
     }
 ]

@@ -6,15 +6,15 @@
         "Link": "https://www.myscheme.gov.in/schemes/cvcis"
     },
     {
-        "Title": "Domestic Funding Of Foreign Training",
-        "Description": "The scheme \"Domestic Funding of Foreign Training (DFFT)\" is a scheme introduced by the Department of Personnel and Training, Government of India in the year 2001-02 with an objective to upgrade the knowledge & skills of Government officers.",
-        "Tags": "Foreign, Government Officers, International, Training Programme",
-        "Link": "https://www.myscheme.gov.in/schemes/dfft-scheme"
-    },
-    {
         "Title": "Right To Information Fellowship",
         "Description": "Under this scheme, DOPT proposes to offer four short-term fellowships to researchers from the field of media / Civil Society professionals / RTI Trainers to conduct field-based research on themes relating to RTI. It is hoped that the research output will enhance their understanding of the RTI Act.",
         "Tags": "Communication, Internship, Journalism, RTI, Student",
         "Link": "https://www.myscheme.gov.in/schemes/rtif"
+    },
+    {
+        "Title": "Domestic Funding Of Foreign Training",
+        "Description": "The scheme \"Domestic Funding of Foreign Training (DFFT)\" is a scheme introduced by the Department of Personnel and Training, Government of India in the year 2001-02 with an objective to upgrade the knowledge & skills of Government officers.",
+        "Tags": "Foreign, Government Officers, International, Training Programme",
+        "Link": "https://www.myscheme.gov.in/schemes/dfft-scheme"
     }
 ]

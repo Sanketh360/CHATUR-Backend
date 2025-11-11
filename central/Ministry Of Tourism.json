@@ -1,20 +1,32 @@
 [
     {
-        "Title": "HRIDAY: Heritage City Development & Augmentation Yojana",
-        "Description": "Launched on 21st January 2015, the scheme \"National Heritage City Development and Augmentation Yojana\", also known as \"HRIDAY\" is a central sector scheme by the Ministry of Tourism. The scheme was introduced to bring together urban planning, economic growth, and heritage conservation.",
-        "Tags": "Cultural, Heritage, Implementation, Infrastructure, Tourism",
-        "Link": "https://www.myscheme.gov.in/schemes/hriday"
-    },
-    {
         "Title": "Marketing Development Assistance Scheme",
         "Description": "The Marketing Development Assistance (MDA) Scheme under the Overseas Promotion & Publicity (OPP) Scheme aims to support the promotion and marketing of Indian tourism in overseas markets.",
         "Tags": "Financial Assistance, International, Operators, Promotion, Tourism",
         "Link": "https://www.myscheme.gov.in/schemes/mdas"
     },
     {
+        "Title": "HRIDAY: Heritage City Development & Augmentation Yojana",
+        "Description": "Launched on 21st January 2015, the scheme \"National Heritage City Development and Augmentation Yojana\", also known as \"HRIDAY\" is a central sector scheme by the Ministry of Tourism. The scheme was introduced to bring together urban planning, economic growth, and heritage conservation.",
+        "Tags": "Cultural, Heritage, Implementation, Infrastructure, Tourism",
+        "Link": "https://www.myscheme.gov.in/schemes/hriday"
+    },
+    {
+        "Title": "Capacity Building For Service Providers - Skill Testing & Certification",
+        "Description": "The scheme \"Skill Testing & Certification\" is a Suo-Moto Sub-Category of Programmes under the Umbrella Scheme of \"Capacity Building for Service Providers\", Ministry of Tourism. In this scheme, financial assistance is provided to conduct Skilling and Re-Skilling Programmes.",
+        "Tags": "Employment, Skill, Tourism, Training",
+        "Link": "https://www.myscheme.gov.in/schemes/cbsp-stc"
+    },
+    {
         "Title": "Pilgrimage Rejuvenation and Spiritual Augmentation Drive (PRASHAD)",
         "Description": "Launched in 2014–2015, the scheme \"Pilgrimage Rejuvenation and Spiritual Augmentation Drive (PRASAD)\" is a Central Sector Scheme by the Ministry of Tourism, Government of India. The scheme focuses on developing and identifying pilgrimage sites across India to enrich the religious tourism experience.",
         "Tags": "Heritage, Infrastructure, Pilgrimage, Rejuvenation, Tourism",
         "Link": "https://www.myscheme.gov.in/schemes/prashad"
+    },
+    {
+        "Title": "Capacity Building For Service Providers - Entrepreneurship Programme",
+        "Description": "The scheme \"Entrepreneurship Programme\" is a Suo-Moto Sub-Scheme of the Ministry of Tourism under the Umbrella Scheme of \"Capacity Building for Service Providers\". In this scheme financial assistance is provided to the institutes (given below) to conduct entrepreneurship development programs.",
+        "Tags": "Entrepreneurship, Skill, Training",
+        "Link": "https://www.myscheme.gov.in/schemes/cbsp-ep"
     }
 ]

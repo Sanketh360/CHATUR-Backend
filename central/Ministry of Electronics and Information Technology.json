@@ -1,15 +1,15 @@
 [
     {
-        "Title": "MeitY - Visvesvaraya PhD Scheme For Electronics & IT",
-        "Description": "A scholarship scheme by the Ministry of Electronics and Information Technology with an objective to enhance the number of PhDs in Electronics System Design & Manufacturing (ESDM) and IT/IT Enabled Services (IT/ITES) sectors in the country.",
-        "Tags": "Fellowship, PhD",
-        "Link": "https://www.myscheme.gov.in/schemes/vpseit"
-    },
-    {
         "Title": "Pradhan Mantri Gramin Digital Saksharta Abhiyaan",
         "Description": "Pradhan Mantri Gramin Digital Saksharta Abhiyaan (PMGDISHA) is a Digital Literacy Scheme by the Ministry of Electronics and Information Technology (MeitY), to make six crore persons in rural areas, across States/UTs, are digitally literate, reaching around 40% of rural households.",
         "Tags": "Digital, Education, Rural Development, Skill",
         "Link": "https://www.myscheme.gov.in/schemes/pmgdisha"
+    },
+    {
+        "Title": "FutureSkills Prime Incentive Program",
+        "Description": "The scheme aims to promote a novel skilling ecosystem in the country, the programme/scheme would incentivize the cost of the eligible course(s) concerned, providing authentic and accredited certifications that are acceptable in the industry.",
+        "Tags": "Course, Education, Learning, Skill, Training",
+        "Link": "https://www.myscheme.gov.in/schemes/fspip"
     },
     {
         "Title": "Internship Scheme By The Unique Identification Authority Of India (UIDAI)",
@@ -18,21 +18,15 @@
         "Link": "https://www.myscheme.gov.in/schemes/isuidai"
     },
     {
-        "Title": "NIELIT Internship Programme",
-        "Description": "The Internship Programme by NIELIT is an opportunity for a student to secure first-hand and practical work experience under the guidance of qualified and experienced Supervisors/Mentors. It also aims at active participation in the learning process through experimentation.",
-        "Tags": "Education, Electronics, Internship, Student",
-        "Link": "https://www.myscheme.gov.in/schemes/nielitip"
-    },
-    {
         "Title": "Digital India Internship Scheme",
         "Description": "An opportunity for a student to secure practical work experience under the guidance of a qualified and experienced Supervisor/Mentor in Ministry of Electronics and Information Technology (MeitY) in the form of Digital India Internship Scheme.",
         "Tags": "E-Governance, Internship, Opportunity, Stipend",
         "Link": "https://www.myscheme.gov.in/schemes/mdiis"
     },
     {
-        "Title": "FutureSkills Prime Incentive Program",
-        "Description": "The scheme aims to promote a novel skilling ecosystem in the country, the programme/scheme would incentivize the cost of the eligible course(s) concerned, providing authentic and accredited certifications that are acceptable in the industry.",
-        "Tags": "Course, Education, Learning, Skill, Training",
-        "Link": "https://www.myscheme.gov.in/schemes/fspip"
+        "Title": "NIELIT Internship Programme",
+        "Description": "The Internship Programme by NIELIT is an opportunity for a student to secure first-hand and practical work experience under the guidance of qualified and experienced Supervisors/Mentors. It also aims at active participation in the learning process through experimentation.",
+        "Tags": "Education, Electronics, Internship, Student",
+        "Link": "https://www.myscheme.gov.in/schemes/nielitip"
     }
 ]

@@ -6,10 +6,22 @@
         "Link": "https://www.myscheme.gov.in/schemes/pmegp"
     },
     {
-        "Title": "Incubation Scheme",
-        "Description": "Incubation Scheme aims to promote and support untapped creativity and to promote adoption of latest technologies in MSMEs that seek the validation of their ideas at the proof-of-concept level.",
-        "Tags": "Business & Entreurprneurship, Capital Support, Financial Support, Plant And Machinery",
-        "Link": "https://www.myscheme.gov.in/schemes/is"
+        "Title": "PM Vishwakarma",
+        "Description": "The scheme \"PM Vishwakarma \" by the Ministry of Micro, Small & Medium Enterprises, is a new scheme that envisages providing end-to-end holistic support to traditional artisans and craftspeople in scaling up their conventional products and services.",
+        "Tags": "Artisans, Craftspeople, Skill Upgradation, Toolkit Incentive",
+        "Link": "https://www.myscheme.gov.in/schemes/pmv"
+    },
+    {
+        "Title": "Coir Udyami Yojana",
+        "Description": "The scheme \"Coir Udyami Yojana\" by the Coir Board, Ministry of MSME, Government of India, aims to modernize the coir industry and generate rural employment. It offers credit-linked financial assistance to establish coir units by eligible applicants.",
+        "Tags": "Coir Board, Coir Production, Credit Linked Subsidy, Enterprises",
+        "Link": "https://www.myscheme.gov.in/schemes/cuy"
+    },
+    {
+        "Title": "Entrepreneurship and Skill Development Programme",
+        "Description": "The O/o DC-MSME under \"Development of MSMEs\" vertical has launched the \"Entrepreneurship and Skill Development Programme (ESDP)\". The Programme is being organized regularly to nurture the talent of youth by enlightening them on various aspects of industrial/business activity required for setting up",
+        "Tags": "Entrepreneurship, ESDP, MSME, Self-employment, Skill Development",
+        "Link": "https://www.myscheme.gov.in/schemes/esdp"
     },
     {
         "Title": "Reimbursement of membership Fee in Government promoted E-Commerce Portals",
@@ -18,45 +30,33 @@
         "Link": "https://www.myscheme.gov.in/schemes/rmfgp"
     },
     {
-        "Title": "Interest Subsidy Eligibility Certificate (isec) Scheme",
-        "Description": "The Interest Subsidy Eligibility Certificate (ISEC) Scheme is an essential mechanism of funding the Khadi programme undertaken by Khadi institutions.",
-        "Tags": "Central Government, Credit, Khadi & Village Industries Boards, Khadi Institution",
-        "Link": "https://www.myscheme.gov.in/schemes/isec"
+        "Title": "Coir Vikas Yojana- Coir Industry Technology Upgradation Scheme",
+        "Description": "The scheme “Coir Industry Technology Upgradation Scheme (CITUS)” is a component of “Coir Vikas Yojana” and the scheme was launched by Ministry of Micro, Small & Medium Enterprises, Government of India.",
+        "Tags": "CITUS, Coir, Coir Industry, MSME, Technology Upgradation",
+        "Link": "https://www.myscheme.gov.in/schemes/cvy-citus"
     },
     {
-        "Title": "Design Scheme Under MSME Innovative Scheme",
-        "Description": "Design scheme will help MSMEs to avail advice on all aspects of design. It helps MSMEs realize and achieve their design-related objectives. This specialist advice will be provided by experienced designers for new product development as well as enhancing existing product portfolio.",
-        "Tags": "Business & Entrepreneurship, Financial Support, Product Design, Product Development",
-        "Link": "https://www.myscheme.gov.in/schemes/ds"
+        "Title": "MSME Sustainable (ZED) Certification Scheme",
+        "Description": "MSME Sustainable (ZED) Certification Scheme is an extensive drive to create awareness amongst MSMEs about Zero Defect Zero Effect (ZED) practices and motivate and incentivize them for ZED Cerficaon while also encouraging them to become MSME Champions.",
+        "Tags": "Business & Entreurprneurship, Certification, Incentives, Rewards, Zero Defect Zero Effect",
+        "Link": "https://www.myscheme.gov.in/schemes/mszcs"
     },
     {
-        "Title": "Special Credit Linked Capital Subsidy Scheme (SCLCSS) for Scheduled Caste/Scheduled Tribe",
-        "Description": "Special Credit Linked Capital Subsidy Scheme (SCLCSS) for Scheduled Caste / Scheduled scheme aims to facilitate capital subsidy to SC/ST MSEs for purchasing of plant & machinery/equipment through institutional finance (bank loan).",
-        "Tags": "Business & Entrepreneurship, Equipment, Financial Assistance, Plant & Machinery, Scheduled Caste, Scheduled Tribe, Subsidy",
-        "Link": "https://www.myscheme.gov.in/schemes/sclcss"
+        "Title": "Coir Vikas Yojana-Skill Upgradation and Mahila Coir Yojana",
+        "Description": "The scheme “Skill Upgradation and Mahila Coir Yojana” is a component of “Coir Vikas Yojana” and the scheme was launched by the Ministry of Micro, Small & Medium Enterprises, Government of India.",
+        "Tags": "Coir, Entrepreneur, Mahila, MSME, Self-employment, Skill Upgradation, Stipend, Training",
+        "Link": "https://www.myscheme.gov.in/schemes/cvy-sumcy"
     },
     {
-        "Title": "Scheme of Fund for Regeneration of Traditional Industries",
-        "Description": "To make the traditional industries more productive and competitive and facilitating their sustainable development, the Govt. of India announced in 2005-06, setting up of a fund for the regeneration of traditional industries. Pursuant to this announcement, a Central Sector Scheme titled the “SFURTI\".",
-        "Tags": "Coir, Hard Intervention, MSME, SFURTI, Soft Intervention, Thematic Intervention, Traditional Industries",
-        "Link": "https://www.myscheme.gov.in/schemes/sfurti"
+        "Title": "International Cooperation Scheme- Capacity Building of First Time MSE Exporters",
+        "Description": "The scheme “International Cooperation Scheme” was launched by the MSME, Govt. of India with the aim to capacity build MSMEs for entering export market by providing reimbursement of various costs incurred by first time MSE exporters on export shipments.",
+        "Tags": "Capacity Building, Cooperation, Exporter, Financial Assistance, International, MSE",
+        "Link": "https://www.myscheme.gov.in/schemes/ics-cbfte"
     },
     {
-        "Title": "Assistance to Training Institutions Scheme",
-        "Description": "Under the scheme, assistance would be provided to the training institutions under the Ministry of MSME for creation, strengthening and expansion of infrastructure, including setting-up of new branches and centres.",
-        "Tags": "ATI, EDI, Financial Assistance, MSME, Training",
-        "Link": "https://www.myscheme.gov.in/schemes/ati"
-    },
-    {
-        "Title": "Coir Vikas Yojana- Export Market Promotion Scheme",
-        "Description": "Coir Board is implementing the Central Sector Scheme “Export Market Promotion Scheme” with a view to improve the export performance of Indian Coir Sector through various export market promotion activities.",
-        "Tags": "Coir, Coir Board, Entrepreneur, Export, Exporter, MSME, Promotion",
-        "Link": "https://www.myscheme.gov.in/schemes/cvy-emps"
-    },
-    {
-        "Title": "Raw Material Assistance Scheme",
-        "Description": "Raw Material Assistance Scheme aims to help MSMEs by way of financing the purchase of Raw Material (Both indigenous & imported). This gives an opportunity to MSMEs to focus better on manufacturing quality products.",
-        "Tags": "Credit Support, MSME, NSIC, Raw Material",
-        "Link": "https://www.myscheme.gov.in/schemes/rmas"
+        "Title": "International Cooperation Scheme- Market Development Assistance",
+        "Description": "The scheme “International Cooperation Scheme” was launched by the MSME, Govt. of India with the aim to capacity build MSMEs for entering the export market by facilitating their participation in international exhibitions/fairs/conferences/seminars/buyer-seller meets abroad.",
+        "Tags": "Cooperation, Development, Enterpris, Industry, International, Market, MSME",
+        "Link": "https://www.myscheme.gov.in/schemes/ics-mda"
     }
 ]

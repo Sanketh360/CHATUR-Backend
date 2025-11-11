@@ -1,27 +1,27 @@
 [
     {
-        "Title": "Pradhan Mantri Kaushal Vikas Yojana - Recognition Of Prior Learning",
-        "Description": "A skill development scheme by Ministry of Skill Development and Entrepreneurship that enables Indian youth with prior learning experience or skills to obtain industry-relevant skill certification.",
-        "Tags": "Industry Training, Kaushal, Skill, Vikas",
-        "Link": "https://www.myscheme.gov.in/schemes/pmkvy-rpl"
-    },
-    {
         "Title": "Pradhan Mantri Kaushal Vikas Yojana - Short Term Training",
         "Description": "A skill development scheme by Ministry of Skill Development and Entrepreneurship for school/college dropouts/unemployed aged 15-45 at PMKVY Training Centres (TCs).",
         "Tags": "Counselling, Dropout, Kaushal, Placement, Skill, Training, Unemployed, Vikas",
         "Link": "https://www.myscheme.gov.in/schemes/pmkvy-stt"
     },
     {
-        "Title": "Skill Loan Scheme",
-        "Description": "A Skill loan scheme by Ministry of Skill Development and Entrepreneurship to provide loan upto Rs. 1,50,000 to student who has secured admission in a course run by Industrial Training Institutes (ITIs), Polytechnics or in a school recognized by Central or State education Boards or in a college affil",
-        "Tags": "Industrial Training Institutes (ITIs), Polytechnics, Skill Development, Student",
-        "Link": "https://www.myscheme.gov.in/schemes/sl"
-    },
-    {
         "Title": "Pradhan Mantri Kaushal Vikas Yojana - Special Projects",
         "Description": "A skill development scheme by Ministry of Skill Development and Entrepreneurship for Marginalized or vulnerable groups which may not meet all the parameters as laid down in the Guidelines of ShortTerm Training (STT) of PMKVY 3.0",
         "Tags": "Economically Backward Section, Kaushal, LWE, Marginalized Groups, Person With Disabilities, PVTG, Scheduled Caste, Scheduled Tribe, Skill, Transgender, Vikas, Vulnerable Groups, Women",
         "Link": "https://www.myscheme.gov.in/schemes/pmkvy-sp"
+    },
+    {
+        "Title": "Pradhan Mantri Kaushal Vikas Yojana - Recognition Of Prior Learning",
+        "Description": "A skill development scheme by Ministry of Skill Development and Entrepreneurship that enables Indian youth with prior learning experience or skills to obtain industry-relevant skill certification.",
+        "Tags": "Industry Training, Kaushal, Skill, Vikas",
+        "Link": "https://www.myscheme.gov.in/schemes/pmkvy-rpl"
+    },
+    {
+        "Title": "Skill Loan Scheme",
+        "Description": "A Skill loan scheme by Ministry of Skill Development and Entrepreneurship to provide loan upto Rs. 1,50,000 to student who has secured admission in a course run by Industrial Training Institutes (ITIs), Polytechnics or in a school recognized by Central or State education Boards or in a college affil",
+        "Tags": "Industrial Training Institutes (ITIs), Polytechnics, Skill Development, Student",
+        "Link": "https://www.myscheme.gov.in/schemes/sl"
     },
     {
         "Title": "National Apprenticeship Promotion Scheme-2",

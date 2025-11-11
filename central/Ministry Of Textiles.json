@@ -1,15 +1,15 @@
 [
     {
-        "Title": "National Handicrafts Development Programme: Infrastructure And Technology Support: URBAN HAAT",
-        "Description": "The scheme \"Infrastructure & Technology Support: URBAN HAAT\" is introduced is to set up a permanent marketing infrastructure in towns/ metropolitan cities to provide direct marketing facilities to handicrafts artisans/handloom weavers, enabling them to sell their products to wider target audience.",
-        "Tags": "Artisan, Entrepreneurship, Handicraft, Handloom, Infrastructure, Technology Support, Urban Haat, Weaver",
-        "Link": "https://www.myscheme.gov.in/schemes/nhdp-iandts-uh"
+        "Title": "National Handicrafts Development Programme: Direct Benefit to Artisans - Supports to Artisans in Indigent Circumstances",
+        "Description": "The scheme \"Direct Benefit to Artisans - Supports to Artisans in Indigent Circumstances\" is designed to give a boost to the handicraft sector in India. Assistance of upto ₹8,000/- per month is granted to the Artisans in Indigent Circumstances in the form of monthly allowance/lump sum grant/ both.",
+        "Tags": "Artisan, Financial Assistance, Handicraft, Pension, Senior Citizen, Social Welfare",
+        "Link": "https://www.myscheme.gov.in/schemes/nhdp-dba-saic"
     },
     {
-        "Title": "National Handloom Development Programme (NHDP): Scholarship Component",
-        "Description": "The scheme targets the children of these weavers, offering financial assistance of up to ₹2,00,000 annually. This support covers tuition, admission, and examination fees at recognized textile institutions. Additionally, beneficiaries receive a monthly stipend of ₹5,000.",
-        "Tags": "Handloom, Scholarship, Textile, Weaver",
-        "Link": "https://www.myscheme.gov.in/schemes/nhdpsc"
+        "Title": "\"Marketing Incentive\" under the \"Handloom Marketing Assistance\" Component of the National Handloom Development Programme",
+        "Description": "The scheme aims to develop and promote marketing channels for handloom products to bring greater visibility to the sector and ensure commensurate remuneration to weavers. It provides Marketing Incentive to eligible handloom agencies for creating conducive conditions for marketing handloom products.",
+        "Tags": "Handloom, Incentive, Marketing, Textile, Weaver",
+        "Link": "https://www.myscheme.gov.in/schemes/mi-hma-nhdp"
     },
     {
         "Title": "Group Insurance Scheme for Powerloom Weavers",
@@ -18,10 +18,28 @@
         "Link": "https://www.myscheme.gov.in/schemes/gispw"
     },
     {
+        "Title": "National Handloom Development Programme (NHDP): Scholarship Component",
+        "Description": "The scheme targets the children of these weavers, offering financial assistance of up to ₹2,00,000 annually. This support covers tuition, admission, and examination fees at recognized textile institutions. Additionally, beneficiaries receive a monthly stipend of ₹5,000.",
+        "Tags": "Handloom, Scholarship, Textile, Weaver",
+        "Link": "https://www.myscheme.gov.in/schemes/nhdpsc"
+    },
+    {
         "Title": "National Handicrafts Development Programme: Infrastructure And Technology Support: EMPORIA",
         "Description": "In the scheme \"Infrastructure and Technology Support: EMPORIA\" assistance would be provided for the setting up of emporia. These would be set up in commercially viable locations in the implementing agencies' own/rented buildings.",
         "Tags": "Artisan, Business, Entrepreneurship, Exhibition, Weaver",
         "Link": "https://www.myscheme.gov.in/schemes/nhdp-iandts-emporia"
+    },
+    {
+        "Title": "Jute Resource-Cum-Production Centre",
+        "Description": "Jute Resource-Cum-Production Centre (JRCPC) will be set up in the local clusters and localities across the country in collaboration with bonafide Agencies who have adequate experience in training and skilling programs and have required training cum-production infrastructure.",
+        "Tags": "Marketing, Production, Resource, Sales, Training Skilling Program",
+        "Link": "https://www.myscheme.gov.in/schemes/jrcpc"
+    },
+    {
+        "Title": "Infrastructure and Technology Support",
+        "Description": "The sub-scheme “Infrastructure and Technology Support” aims to develop world-class infrastructure in the country to support handicraft production, enhance product quality, and reduce costs to enable it to compete in the global market.",
+        "Tags": "Handicraft, Infrastructure, Marketing And Sourcing Hub, Technology Support",
+        "Link": "https://www.myscheme.gov.in/schemes/iats"
     },
     {
         "Title": "National Handloom Development Programme: Concessional Credit/Weaver MUDRA Scheme",
@@ -36,15 +54,9 @@
         "Link": "https://www.myscheme.gov.in/schemes/sga"
     },
     {
-        "Title": "National Handicrafts Development Programme: Direct Benefit to Artisans - Supports to Artisans in Indigent Circumstances",
-        "Description": "The scheme \"Direct Benefit to Artisans - Supports to Artisans in Indigent Circumstances\" is designed to give a boost to the handicraft sector in India. Assistance of upto ₹8,000/- per month is granted to the Artisans in Indigent Circumstances in the form of monthly allowance/lump sum grant/ both.",
-        "Tags": "Artisan, Financial Assistance, Handicraft, Pension, Senior Citizen, Social Welfare",
-        "Link": "https://www.myscheme.gov.in/schemes/nhdp-dba-saic"
-    },
-    {
-        "Title": "National Handicrafts Development Programme: Research & Development Scheme",
-        "Description": "The \"NHDP: Research & Development Scheme\" is introduced to generate feedback on economic, social, aesthetic, and promotional aspects of various crafts and artisans in the handicraft sector. The surveys and studies are sponsored/conducted to generate suitable inputs for planning purposes.",
-        "Tags": "Grant-in-Aid, Handicraft, Research, Textile",
-        "Link": "https://www.myscheme.gov.in/schemes/nhdp-randds"
+        "Title": "Jute Raw Material Bank Scheme",
+        "Description": "Jute Raw Material Bank Scheme (JRMB) will be set up in the local clusters across the country in collaboration with bonafide Agencies who have adequate experience in similar activities and have the required storage, display, and selling infrastructure.",
+        "Tags": "Jute, Operating Agencies, Raw Material, Small Units, WSHGs",
+        "Link": "https://www.myscheme.gov.in/schemes/jrmbs"
     }
 ]

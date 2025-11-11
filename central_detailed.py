@@ -11,7 +11,7 @@ from selenium.webdriver.support import expected_conditions as EC
 from bs4 import BeautifulSoup
 from collections import OrderedDict
 
-CHROMEDRIVER_PATH = "D:/chromedriver-win64/chromedriver.exe"
+CHROMEDRIVER_PATH = "d:/chromedriver-win64/chromedriver-win64/chromedriver.exe"
 INPUT_DIR = "central"
 OUTPUT_DIR = "central_schemes"
 os.makedirs(OUTPUT_DIR, exist_ok=True)

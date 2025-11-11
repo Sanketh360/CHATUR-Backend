@@ -1,15 +1,15 @@
 [
     {
-        "Title": "Coaching Schemes For Sc/st/obc (non-creamy Layer) & Minority Students For Universities",
-        "Description": "Coaching schemes for students belonging to SC (Scheduled Caste), ST (Scheduled Tribe), OBC (Other Backward Classes) (non-creamy layer), and minority communities are implemented to provide them with equal opportunities and support in pursuing higher education.",
-        "Tags": "Coaching, Other Backward Classes, Scheduled Caste, Scheduled Tribe, Students",
-        "Link": "https://www.myscheme.gov.in/schemes/csmsu"
+        "Title": "Upgrading the Skills and Training in Traditional Arts/Crafts for Development",
+        "Description": "The Upgrading the Skills and Training in Traditional Arts/Crafts for Development (USTTAD) scheme is a program launched by the Ministry of Minority Affairs, Government of India, in 2015.",
+        "Tags": "None",
+        "Link": "https://www.myscheme.gov.in/schemes/usttad"
     },
     {
-        "Title": "Shahari Waqf Sampatti Vikas Yojana",
-        "Description": "Under the scheme, interest free loan to Waqf Boards (WBs)/waqf institutions is granted to various Waqf Boards and Waqf Institutions in the country for construction of economically viable buildings on the Waqf land, such as commercial complex, marriage halls, hospitals, cold storage etc..",
-        "Tags": "Grant In Aid, Interest Free Loan, Waqf Boards, Waqf Institutions, Waqf Property",
-        "Link": "https://www.myscheme.gov.in/schemes/swsvy"
+        "Title": "Pre Matric Scholarship For Minorities",
+        "Description": "A scholarship scheme by Ministry of Minority Affairs for students from minority communities studying in Class 1st to Class 10th in India in a government or private school, including such residential Government institutes and eligible private institutes selected and notified in a transparent manner.",
+        "Tags": "Admission Fee, Education, Minority, Pre-matric, Scholarship, School, Social Welfare, Student, Tuition Fee",
+        "Link": "https://www.myscheme.gov.in/schemes/presm"
     },
     {
         "Title": "Maulana Azad National Fellowship For Minority Students",
@@ -22,6 +22,12 @@
         "Description": "Padho Pardesh is a scheme of interest subsidy on educational loans for overseas studies for the students belonging to the minority communities. The scheme was launched by the Ministry of Minority Affairs in 2006 under the Prime Minister's New 15 Point Programme for the Welfare of Minorities.",
         "Tags": "Education Loan, Higher Education, Minority Students, Subsidy",
         "Link": "https://www.myscheme.gov.in/schemes/ppma"
+    },
+    {
+        "Title": "Coaching Schemes For Sc/st/obc (non-creamy Layer) & Minority Students For Universities",
+        "Description": "Coaching schemes for students belonging to SC (Scheduled Caste), ST (Scheduled Tribe), OBC (Other Backward Classes) (non-creamy layer), and minority communities are implemented to provide them with equal opportunities and support in pursuing higher education.",
+        "Tags": "Coaching, Other Backward Classes, Scheduled Caste, Scheduled Tribe, Students",
+        "Link": "https://www.myscheme.gov.in/schemes/csmsu"
     },
     {
         "Title": "Merit Cum Means Based Scholarship For Students Belonging To The Minority Communities",
@@ -48,15 +54,9 @@
         "Link": "https://www.myscheme.gov.in/schemes/jpshc"
     },
     {
-        "Title": "Pre Matric Scholarship For Minorities",
-        "Description": "A scholarship scheme by Ministry of Minority Affairs for students from minority communities studying in Class 1st to Class 10th in India in a government or private school, including such residential Government institutes and eligible private institutes selected and notified in a transparent manner.",
-        "Tags": "Admission Fee, Education, Minority, Pre-matric, Scholarship, School, Social Welfare, Student, Tuition Fee",
-        "Link": "https://www.myscheme.gov.in/schemes/presm"
-    },
-    {
-        "Title": "Upgrading the Skills and Training in Traditional Arts/Crafts for Development",
-        "Description": "The Upgrading the Skills and Training in Traditional Arts/Crafts for Development (USTTAD) scheme is a program launched by the Ministry of Minority Affairs, Government of India, in 2015.",
-        "Tags": "None",
-        "Link": "https://www.myscheme.gov.in/schemes/usttad"
+        "Title": "Shahari Waqf Sampatti Vikas Yojana",
+        "Description": "Under the scheme, interest free loan to Waqf Boards (WBs)/waqf institutions is granted to various Waqf Boards and Waqf Institutions in the country for construction of economically viable buildings on the Waqf land, such as commercial complex, marriage halls, hospitals, cold storage etc..",
+        "Tags": "Grant In Aid, Interest Free Loan, Waqf Boards, Waqf Institutions, Waqf Property",
+        "Link": "https://www.myscheme.gov.in/schemes/swsvy"
     }
 ]
